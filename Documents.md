@@ -1,1 +1,1 @@
-(https://github.com/msalamat/plan-your-vote-cms/blob/develop/README.md)
+https://github.com/msalamat/plan-your-vote-cms/blob/develop/README.md
