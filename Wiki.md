@@ -13,14 +13,14 @@ Open Voting Tool is a open source project created by Medhat & BCIT CST Informati
 The purpose of this project is to develop a web app look like the one that City of Vancouver currently has, but can be used by anyone using CMS. The application must be used and implemented by anyone and any organization
 
 ## Feature Documents
-- [PDF Generator](./doc/PDF.md)
-- [Database Config](./doc/DBConfig.md)
-- [Accessibility](./doc/Accessibility.md)
-- [Docker](./doc/Dockerization.md)
-- [Unit Tests](./doc/unit-test.md)
-- [Localization](./doc/Localization.md)
-- [Customizability](./doc/Customizability.md)
-- [DBConfig](./doc/DBConfig.md)
+- [PDF Generator](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/PDF.md)
+- [Database Config](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/DBConfig.md)
+- [Accessibility](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/Accessibility.md)
+- [Docker](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/Dockerization.md)
+- [Unit Tests](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/unit-test.md)
+- [Localization](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/Localization.md)
+- [Customizability](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/Customizability.md)
+- [DBConfig](https://github.com/msalamat/plan-your-vote-cms/blob/develop/doc/DBConfig.md)
 
 ## Branch Structure
 Developers must not push their changes directly to `master`. They can push currently to `develop`, but we recommend protect `develop` so that they cannot push directly. We do not have naming conventions for branches as well, but recommend setup conventions.
